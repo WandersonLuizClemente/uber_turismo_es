@@ -4,6 +4,7 @@ Fotos do Wikimedia Commons, recortadas e reduzidas. As versões recortadas de fo
 
 | Arquivo | Original | Autor | Licença |
 |---|---|---|---|
+| `capa.jpg` | [Convento da Penha e Terceira Ponte com Mar e Vitória ao fundo (edited).jpg](https://commons.wikimedia.org/wiki/File:Convento_da_Penha_e_Terceira_Ponte_com_Mar_e_Vit%C3%B3ria_ao_fundo_(edited).jpg) | Tavelini | CC BY-SA 4.0 |
 | `catedral.jpg` | [Catedral Metropolitana de Vitória Espírito Santo 2019-2908.jpg](https://commons.wikimedia.org/wiki/File:Catedral%20Metropolitana%20de%20Vit%C3%B3ria%20Esp%C3%ADrito%20Santo%202019-2908.jpg) | Paul R. Burley | CC BY-SA 4.0 |
 | `palacio-anchieta.jpg` | [Palácio Anchieta Vitória Espírito Santo 2019-4649.jpg](https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio%20Anchieta%20Vit%C3%B3ria%20Esp%C3%ADrito%20Santo%202019-4649.jpg) | Paul R. Burley | CC BY-SA 4.0 |
 | `camburi.jpg` | [Praia de Camburi - Vitória-ES - panoramio (105).jpg](https://commons.wikimedia.org/wiki/File:Praia%20de%20Camburi%20-%20Vit%C3%B3ria-ES%20-%20panoramio%20%28105%29.jpg) | Vilamir Azevedo | CC BY-SA 3.0 |
