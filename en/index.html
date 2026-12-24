@@ -58,11 +58,12 @@ h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size
 <style>
 .car{background:var(--soft)}.car .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 64px;align-items:center}
 .car img{display:block;width:100%;max-width:500px;height:auto;margin:auto;filter:drop-shadow(0 16px 12px rgb(0 0 0/.28))}
+.duo{display:flex;align-items:flex-end;justify-content:center}.car .duo img{margin:0;flex:0 1 auto;width:72%}.car .duo .eu{width:34%;margin-left:-8%;position:relative}
 .car dl{margin:22px 0 0;display:grid;gap:16px}.car dt{font:700 21px/1.2 Gabarito,Figtree,system-ui,sans-serif}.car dd{margin:2px 0 0;max-width:56ch}
-@media(max-width:700px){.car .in{grid-template-columns:minmax(0,1fr)}.car img{max-width:340px}}
+@media(max-width:700px){.car .in{grid-template-columns:minmax(0,1fr)}.duo{max-width:400px;margin:auto}}
 </style>
-<section class="band car" id="carro"><div class="in"><img src="../fotos/carro.webp" width="1000" height="846" alt="White Hyundai HB20 used on the tours, front view"><div><h2>I pick you up</h2><dl>
-<div><dt>Within 100 km</dt><dd>Send your pick-up address on WhatsApp and I will confirm.</dd></div>
+<section class="band car" id="carro"><div class="in"><div class="duo"><img src="../fotos/carro.webp" width="1000" height="846" alt="White Hyundai HB20 used on the tours, front view"><img class="eu" src="../fotos/wanderson.webp" width="519" height="892" alt="Cartoon of Wanderson in sunglasses giving two thumbs up"></div><div><h2>I pick you up</h2><p style="margin-top:8px">I am Wanderson, your driver on the tours.</p><dl>
+<div><dt>Within 100 km of Vitória Airport</dt><dd>I pick you up anywhere within that range. Send your pick-up address on WhatsApp and I will confirm.</dd></div>
 <div><dt>Up to 4 passengers</dt><dd>In a white Hyundai HB20. Let me know about children or large luggage.</dd></div>
 <div><dt>Price on request</dt><dd>It depends on distance, time and stops. Agree on everything before the tour, including tolls, parking and waiting time.</dd></div>
 </dl></div></div></section>

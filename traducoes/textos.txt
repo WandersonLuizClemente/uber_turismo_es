@@ -122,7 +122,10 @@ Passeios de carro com o Wanderson, para até 4 passageiros. Marque os lugares qu
 >Escolher lugares<|>Choose places<|>Elegir lugares<
 Hyundai HB20 branco usado nos passeios, visto de frente|White Hyundai HB20 used on the tours, front view|Hyundai HB20 blanco usado en los paseos, visto de frente
 Eu busco você|I pick you up|Paso a buscarlo
-Raio de até 100 km|Within 100 km|Hasta 100 km a la redonda
+Até 100 km do Aeroporto de Vitória|Within 100 km of Vitória Airport|Hasta 100 km del Aeropuerto de Vitória
+Busco em qualquer ponto dentro desse raio. |I pick you up anywhere within that range. |Lo busco en cualquier punto dentro de ese radio. 
+Sou o Wanderson, seu motorista nos passeios.|I am Wanderson, your driver on the tours.|Soy Wanderson, su conductor en los paseos.
+Caricatura do Wanderson, de óculos escuros, fazendo sinal de positivo|Cartoon of Wanderson in sunglasses giving two thumbs up|Caricatura de Wanderson con gafas de sol y los pulgares arriba
 Envie o endereço de busca pelo WhatsApp e eu confirmo.|Send your pick-up address on WhatsApp and I will confirm.|Envíe la dirección por WhatsApp y le confirmo.
 Até 4 passageiros|Up to 4 passengers|Hasta 4 pasajeros
 Em um Hyundai HB20 branco. Avise se houver criança ou muita bagagem.|In a white Hyundai HB20. Let me know about children or large luggage.|En un Hyundai HB20 blanco. Avise si hay niños o mucho equipaje.

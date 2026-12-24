@@ -58,11 +58,12 @@ h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size
 <style>
 .car{background:var(--soft)}.car .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 64px;align-items:center}
 .car img{display:block;width:100%;max-width:500px;height:auto;margin:auto;filter:drop-shadow(0 16px 12px rgb(0 0 0/.28))}
+.duo{display:flex;align-items:flex-end;justify-content:center}.car .duo img{margin:0;flex:0 1 auto;width:72%}.car .duo .eu{width:34%;margin-left:-8%;position:relative}
 .car dl{margin:22px 0 0;display:grid;gap:16px}.car dt{font:700 21px/1.2 Gabarito,Figtree,system-ui,sans-serif}.car dd{margin:2px 0 0;max-width:56ch}
-@media(max-width:700px){.car .in{grid-template-columns:minmax(0,1fr)}.car img{max-width:340px}}
+@media(max-width:700px){.car .in{grid-template-columns:minmax(0,1fr)}.duo{max-width:400px;margin:auto}}
 </style>
-<section class="band car" id="carro"><div class="in"><img src="fotos/carro.webp" width="1000" height="846" alt="Hyundai HB20 branco usado nos passeios, visto de frente"><div><h2>Eu busco você</h2><dl>
-<div><dt>Raio de até 100 km</dt><dd>Envie o endereço de busca pelo WhatsApp e eu confirmo.</dd></div>
+<section class="band car" id="carro"><div class="in"><div class="duo"><img src="fotos/carro.webp" width="1000" height="846" alt="Hyundai HB20 branco usado nos passeios, visto de frente"><img class="eu" src="fotos/wanderson.webp" width="519" height="892" alt="Caricatura do Wanderson, de óculos escuros, fazendo sinal de positivo"></div><div><h2>Eu busco você</h2><p style="margin-top:8px">Sou o Wanderson, seu motorista nos passeios.</p><dl>
+<div><dt>Até 100 km do Aeroporto de Vitória</dt><dd>Busco em qualquer ponto dentro desse raio. Envie o endereço de busca pelo WhatsApp e eu confirmo.</dd></div>
 <div><dt>Até 4 passageiros</dt><dd>Em um Hyundai HB20 branco. Avise se houver criança ou muita bagagem.</dd></div>
 <div><dt>Preço a combinar</dt><dd>Depende da distância, do tempo e das paradas. Combine tudo antes do passeio, incluindo pedágio, estacionamento e espera.</dd></div>
 </dl></div></div></section>
