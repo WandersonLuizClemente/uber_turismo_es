@@ -27,7 +27,12 @@ Rochedo que muda de tom com a luz, em parque estadual.|Rock peak that changes co
 Rua de lazer, flores e herança alemã e pomerana.|Pedestrian street, flowers and German and Pomeranian heritage.|Calle peatonal, flores y herencia alemana y pomerania.
 Agroturismo em família: café, queijo, socol e mesa italiana.|Family farm tourism: coffee, cheese, socol cured pork and Italian cooking.|Agroturismo familiar: café, queso, socol y mesa italiana.
 Cidade de imigração italiana, com vinho, casario e beija-flores.|Italian-settled town with wine, old houses and hummingbirds.|Ciudad de inmigración italiana, con vino, casas antiguas y colibríes.
-Mosteiro budista na mata, com um Buda gigante perto da BR-101.|Buddhist monastery in the forest, with a giant Buddha near the BR-101 road.|Monasterio budista en el bosque, con un Buda gigante cerca de la BR-101.
+Estátua de 35 metros na Praça Torii, às margens da BR-101. Visita gratuita, todos os dias.|35-metre statue in Torii Square, beside the BR-101 road. Free entry, every day.|Estatua de 35 metros en la plaza Torii, junto a la BR-101. Entrada gratuita, todos los días.
+Mosteiro budista em meio à mata, perto do Grande Buda.|Buddhist monastery in the forest, near the Great Buddha.|Monasterio budista en el bosque, cerca del Gran Buda.
+Visita aos domingos, com entrada das 8h às 10h. Confirme vagas e taxa.|Sunday visits, with entry from 8 to 10 am. Check availability and fee.|Visitas los domingos, con ingreso de 8 a 10 h. Confirme cupos y tarifa.
+Desde 1986, parada clássica de estrada. Peça o pastel com caldo de cana.|Since 1986, a classic roadside stop. Try the pastel (fried filled pastry) with sugar cane juice.|Desde 1986, una parada clásica de ruta. Pida el pastel frito con jugo de caña.
+'Buda e pastel'|'Buddha and pastel'|'Buda y pastel'
+Bate e volta pela BR-101, com o litoral da Serra no caminho.|A day trip along the BR-101, with the Serra coast on the way.|Ida y vuelta por la BR-101, con la costa de Serra en el camino.
 Terceiro ponto mais alto do Brasil, na divisa com Minas Gerais.|Brazil’s third-highest peak, on the Minas Gerais border.|Tercer punto más alto de Brasil, en el límite con Minas Gerais.
 Grande queda-d’água em parque estadual.|Large waterfall in a state park.|Gran cascada en un parque estatal.
 A casa onde o cantor viveu a infância.|Childhood home of singer Roberto Carlos.|La casa donde el cantante vivió su infancia.
@@ -88,7 +93,7 @@ Agroturismo e mesa farta.|Farm visits and hearty food.|Agroturismo y buena mesa.
 Domínio público|Public domain|Dominio público
 Uso com atribuição|Use with attribution|Uso con atribución
 >Foto: ${|>Photo: ${|>Foto: ${
-Almoço: |Lunch: |Almuerzo: 
+'Almoço'|'Lunch'|'Almuerzo'
 Olá, Wanderson! Vi a página de roteiros do Espírito Santo e quero combinar um passeio.|Hello Wanderson! I saw your Espírito Santo tours page and would like to arrange a trip.|¡Hola, Wanderson! Vi la página de paseos por Espírito Santo y quiero coordinar uno.
 Lugares que escolhi|Places I chose|Lugares que elegí
 Onde quero comer|Where I want to eat|Dónde quiero comer
@@ -108,7 +113,7 @@ Roteiro marcado|Route selected|Ruta elegida
 <title>Roteiro turístico capixaba</title>|<title>Espírito Santo private tours</title>|<title>Paseos por Espírito Santo</title>
 Pontos turísticos do Espírito Santo por região. Escolha os lugares e envie seu roteiro pelo WhatsApp.|Places to visit in Espírito Santo, Brazil, by region. Choose yours and send your route on WhatsApp.|Lugares turísticos de Espírito Santo, Brasil, por región. Elija los suyos y envíe su ruta por WhatsApp.
 Passeios pelo Espírito Santo com o Wanderson|Espírito Santo tours with Wanderson|Paseos por Espírito Santo con Wanderson
-Praias, montanhas, voo livre e moqueca. Carro para até 4 passageiros. Monte seu roteiro e combine pelo WhatsApp.|Beaches, mountains, free flight and moqueca. Car for up to 4 passengers. Plan your route and arrange it on WhatsApp.|Playas, montañas, vuelo libre y moqueca. Auto para hasta 4 pasajeros. Arme su ruta y coordine por WhatsApp.
+Praias, montanhas, Buda gigante, voo livre e moqueca. Carro para até 4 passageiros. Monte seu roteiro e combine pelo WhatsApp.|Beaches, mountains, a giant Buddha, free flight and moqueca. Car for up to 4 passengers. Plan your route and arrange it on WhatsApp.|Playas, montañas, un Buda gigante, vuelo libre y moqueca. Auto para hasta 4 pasajeros. Arme su ruta y coordine por WhatsApp.
 >O carro</a>|>The car</a>|>El auto</a>
 >Lugares</a>|>Places</a>|>Lugares</a>
 >Roteiros</a>|>Routes</a>|>Rutas</a>

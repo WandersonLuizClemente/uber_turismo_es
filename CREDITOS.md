@@ -40,6 +40,7 @@ Fotos do Wikimedia Commons, recortadas e reduzidas. As versões recortadas de fo
 | `regencia.jpg` | [Regência - Linhares - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Reg%C3%AAncia%20-%20Linhares%20-%20panoramio.jpg) | Rafael Vianna Croffi | CC BY-SA 3.0 |
 | `juparana.jpg` | [Lagoa Juparanã - Linhares-ES - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Lagoa%20Juparan%C3%A3%20-%20Linhares-ES%20-%20panoramio.jpg) | Vilamir Azevedo | CC BY-SA 3.0 |
 | `pontoes.jpg` | [Monumento Natural dos Pontões Capixabas - vista.JPG](https://commons.wikimedia.org/wiki/File:Monumento%20Natural%20dos%20Pont%C3%B5es%20Capixabas%20-%20vista.JPG) | Misstetei | CC BY-SA 3.0 |
+| `portal-mosteiro.jpg` | [Portal do mosteiro de Ibiraçu.jpg](https://commons.wikimedia.org/wiki/File:Portal_do_mosteiro_de_Ibira%C3%A7u.jpg) | Denis Rizzoli | CC BY-SA 3.0 |
 | `moxuara.jpg` | [Vista parcial da sede de Cariacica ES com o Monte Mochuara ao fundo.JPG](https://commons.wikimedia.org/wiki/File:Vista_parcial_da_sede_de_Cariacica_ES_com_o_Monte_Mochuara_ao_fundo.JPG) | HVL | CC BY 4.0 |
 | `rampa-alfredo-chaves.jpg` | [FernandoMadeira RampadeVooLivre AlfredoChaves ES (40849505412).jpg](https://commons.wikimedia.org/wiki/File:FernandoMadeira_RampadeVooLivre_AlfredoChaves_ES_(40849505412).jpg) | Fernando Madeira/MTur Destinos | Domínio público |
 

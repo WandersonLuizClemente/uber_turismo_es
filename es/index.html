@@ -8,7 +8,7 @@
 <link rel="alternate" hreflang="pt-BR" href="https://wandersonluizclemente.github.io/uber_turismo_es/"><link rel="alternate" hreflang="en" href="https://wandersonluizclemente.github.io/uber_turismo_es/en/"><link rel="alternate" hreflang="es" href="https://wandersonluizclemente.github.io/uber_turismo_es/es/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://wandersonluizclemente.github.io/uber_turismo_es/es/">
 <meta property="og:title" content="Paseos por Espírito Santo con Wanderson">
-<meta property="og:description" content="Playas, montañas, vuelo libre y moqueca. Auto para hasta 4 pasajeros. Arme su ruta y coordine por WhatsApp.">
+<meta property="og:description" content="Playas, montañas, un Buda gigante, vuelo libre y moqueca. Auto para hasta 4 pasajeros. Arme su ruta y coordine por WhatsApp.">
 <meta property="og:image" content="https://wandersonluizclemente.github.io/uber_turismo_es/fotos/previa-es.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Gabarito:wght@600;700&display=swap">
 <style>
@@ -72,7 +72,7 @@ h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size
 <div class="chips" id="chips"></div><input type="search" id="busca" aria-label="Buscar lugar o ciudad" placeholder="Buscar lugar o ciudad"><p id="total" aria-live="polite"></p><div class="grid" id="grid"></div></div></section>
 
 <style>
-.rot{background:var(--soft)}.rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:40px 32px;margin-top:28px}
+.rot{background:var(--soft)}.rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:40px 32px;margin-top:28px}
 .rg article{display:flex;flex-direction:column}.rg ol{list-style:none;margin:14px 0 18px;padding:0;flex:1}.rg li{position:relative;padding:0 0 16px 26px}
 .rg li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:50%;background:#c5405a}
 .rg li:not(:last-child)::after{content:"";position:absolute;left:5px;top:19px;bottom:-7px;width:2px;background:#c5405a}
@@ -137,7 +137,7 @@ const L=[
 ['Montaña','Centro de Domingos Martins','Domingos Martins','Calle peatonal, flores y herencia alemana y pomerania.'],
 ['Montaña','Venda Nova do Imigrante','Venda Nova do Imigrante','Agroturismo familiar: café, queso, socol y mesa italiana.'],
 ['Montaña','Santa Teresa','Santa Teresa','Ciudad de inmigración italiana, con vino, casas antiguas y colibríes.'],
-['Montaña','Mosteiro Zen Morro da Vargem','Ibiraçu','Monasterio budista en el bosque, con un Buda gigante cerca de la BR-101.'],
+['Ibiraçu','Grande Buda de Ibiraçu','Ibiraçu','Estatua de 35 metros en la plaza Torii, junto a la BR-101. Entrada gratuita, todos los días.'],
 ['Caparaó y sur','Pico da Bandeira','Parque Nacional do Caparaó','Tercer punto más alto de Brasil, en el límite con Minas Gerais.'],
 ['Caparaó y sur','Cachoeira da Fumaça','Alegre','Gran cascada en un parque estatal.'],
 ['Caparaó y sur','Casa de Cultura Roberto Carlos','Cachoeiro de Itapemirim','La casa donde el cantante vivió su infancia.'],
@@ -152,7 +152,8 @@ const L=[
 ['Vuelo libre','Rampa de Ubá','Castelo','A 902 metros de altitud, recibe competiciones nacionales y mundiales. Mejor época: marzo a septiembre.'],
 ['Vuelo libre','Rampa do Monjolo','Baixo Guandu','Referencia internacional de vuelo, a unos 20 km de la ciudad. El tramo final es de tierra.','Queda lejos de la capital: mejor pasar la noche.'],
 ['Vuelo libre','Rampa Pedra do Urubu','Viana','La opción más cercana a Vitória, con acceso por la BR-262.','Confirme que esté abierto.'],
-['Vuelo libre','Rampa do Mirante','Vargem Alta','En la ruta entre Cachoeiro y Vargem Alta, con acceso asfaltado, bar y restaurante.','Confirme que esté abierto.']];
+['Vuelo libre','Rampa do Mirante','Vargem Alta','En la ruta entre Cachoeiro y Vargem Alta, con acceso asfaltado, bar y restaurante.','Confirme que esté abierto.'],
+['Ibiraçu','Mosteiro Zen Morro da Vargem','Ibiraçu','Monasterio budista en el bosque, cerca del Gran Buda.','Visitas los domingos, con ingreso de 8 a 10 h. Confirme cupos y tarifa.']];
 // Restaurantes: [região, nome, local, descrição]
 const C=[
 ['Vitória y Vila Velha','Restaurante São Pedro','Praia do Suá, Vitória','Abierto desde 1952, referencia en moqueca capixaba.'],
@@ -161,6 +162,7 @@ const C=[
 ['Vitória y Vila Velha','Restaurante Atlântica','Praia da Costa, Vila Velha','Desde 1967. Moqueca y camarones en coco.'],
 ['Serra','Enseada de Manguinhos','Manguinhos, Serra','Moqueca y mariscos a orillas de la playa.'],
 ["Serra","Berro d'Água",'Jacaraípe, Serra','Desde 1981, con pescados frente al mar.'],
+['Ibiraçu','Parada Ibiraçu','BR-101, Ibiraçu','Desde 1986, una parada clásica de ruta. Pida el pastel frito con jugo de caña.'],
 ['Guarapari','Restaurante Gaeta','Meaípe, Guarapari','Desde 1966, uno de los clásicos de la moqueca.'],
 ['Guarapari','Cantinho do Curuca','Meaípe, Guarapari','Mariscos en porciones abundantes.'],
 ['Pedra Azul','Don Due','Domingos Martins','Cocina italiana en la zona de la Rota do Lagarto.'],
@@ -204,12 +206,13 @@ const F={"0": ["catedral", "Catedral Metropolitana de Vitória Espírito Santo 2
 "32": ["itaunas", "Dunas de Itaúnas ES.jpg", "Lemoris", "CC BY-SA 4.0"],
 "33": ["regencia", "Regência - Linhares - panoramio.jpg", "Rafael Vianna Croffi", "CC BY-SA 3.0"],
 "34": ["juparana", "Lagoa Juparanã - Linhares-ES - panoramio.jpg", "Vilamir Azevedo", "CC BY-SA 3.0"],
-"36": ["moxuara", "Vista parcial da sede de Cariacica ES com o Monte Mochuara ao fundo.JPG", "HVL", "CC BY 4.0"], "37": ["rampa-alfredo-chaves", "FernandoMadeira RampadeVooLivre AlfredoChaves ES (40849505412).jpg", "Fernando Madeira/MTur Destinos", "Dominio público"], "35": ["pontoes", "Monumento Natural dos Pontões Capixabas - vista.JPG", "Misstetei", "CC BY-SA 3.0"]};
+"43": ["portal-mosteiro", "Portal do mosteiro de Ibiraçu.jpg", "Denis Rizzoli", "CC BY-SA 3.0"], "36": ["moxuara", "Vista parcial da sede de Cariacica ES com o Monte Mochuara ao fundo.JPG", "HVL", "CC BY 4.0"], "37": ["rampa-alfredo-chaves", "FernandoMadeira RampadeVooLivre AlfredoChaves ES (40849505412).jpg", "Fernando Madeira/MTur Destinos", "Dominio público"], "35": ["pontoes", "Monumento Natural dos Pontões Capixabas - vista.JPG", "Misstetei", "CC BY-SA 3.0"]};
 const lic=t=>{const m=t.match(/^CC (BY(?:-SA)?) ([\d.]+)$/);return m?`<a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/">${t}</a>`:t};
 const foto=i=>{const f=F[i];if(!f&&L[i][0]==='Vuelo libre')return `<figure><svg viewBox="0 0 640 427" aria-hidden="true"><path fill="#8cc3dc" d="M0 0h640v427H0z"/><path fill="#6f86ab" d="M0 330q160-120 320-40t320-60v197H0z"/><path fill="#2f6b57" d="M0 270q150 10 260 90t380 40v27H0z"/><path fill="none" stroke="#0d2b40" stroke-width="2" d="M292 118l74 118M350 88l16 148M418 86l-50 150M476 112L368 236"/><path fill="#c5405a" d="M282 122q96-92 204-6-14-4-24 6-80-54-158 4-10-10-22-4z"/><circle cx="367" cy="232" r="7" fill="#0d2b40"/><path stroke="#0d2b40" stroke-width="10" stroke-linecap="round" d="M367 246v16l20 8" fill="none"/></svg></figure>`;return f?`<figure><img src="../fotos/${f[0]}.jpg" width="640" height="427" loading="lazy" alt="${esc(L[i][1])}, ${L[i][2]}"><figcaption><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f[1])}">Foto: ${f[2]}</a> · ${lic(f[3])}</figcaption></figure>`:'<figure><svg viewBox="0 0 640 427" aria-hidden="true"><path fill="#f5b7b8" d="M0 0h640v427H0z"/><path fill="#6f86ab" d="M0 300q150-190 300-40t340-60v227H0z"/><path fill="#2f6b57" d="M0 360q200-110 360-20t280-30v117H0z"/></svg></figure>'};
-// [título, observação, lugares pelo nome, almoço pelo nome (opcional)]
+// [título, observação, lugares pelo nome, refeição pelo nome (opcional), rótulo no lugar de Almoço (opcional)]
 const R=[
 ['Fe e historia','',['Convento da Penha','Prainha','Palácio Anchieta','Catedral Metropolitana'],'Restaurante Atlântica'],
+['Buda y pastel','Ida y vuelta por la BR-101, con la costa de Serra en el camino.',['Grande Buda de Ibiraçu','Igreja e Residência dos Reis Magos'],'Parada Ibiraçu','Pastel'],
 ['Costa de Serra','',['Igreja e Residência dos Reis Magos','Jacaraípe','Manguinhos'],'Enseada de Manguinhos'],
 ['Sol en Guarapari','',['Parque Paulo César Vinha','Praia da Areia Preta','Meaípe'],'Restaurante Gaeta'],
 ['Aire fresco de montaña','',['Centro de Domingos Martins','Pedra Azul','Venda Nova do Imigrante'],'Don Due'],
@@ -218,7 +221,7 @@ const R=[
 ['Vuelo en Alfredo Chaves','Vuelo por la mañana y costa por la tarde, si el clima ayuda.',['Rampa de Cachoeira Alta','Santuário de São José de Anchieta','Iriri']],
 ['Vuelo en Santa Teresa','Mejor los sábados, domingos y feriados.',['Rampa do Caravaggio','Santa Teresa'],'Giardino Ristorante'],
 ['Ruta de la moqueca','De la olla de barro al plato.',['Paneleiras de Goiabeiras','Praia de Camburi','Convento da Penha'],'Restaurante São Pedro'],
-['Sabores de la montaña','Agroturismo y buena mesa.',['Venda Nova do Imigrante','Pedra Azul'],'Espigueiro']].map(r=>[r[0],r[1],r[2].map(n=>L.findIndex(l=>l[1]===n)),r[3]]);
+['Sabores de la montaña','Agroturismo y buena mesa.',['Venda Nova do Imigrante','Pedra Azul'],'Espigueiro']].map(r=>[r[0],r[1],r[2].map(n=>L.findIndex(l=>l[1]===n)),r[3],r[4]||'Almuerzo']);
 const $=i=>document.getElementById(i),esc=s=>s.replace(/&/g,'&amp;');
 const lim=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const K='roteiro-es';let sel=new Set(),reg='Todos';
@@ -235,7 +238,7 @@ function draw(){const q=lim($('busca').value.trim()),ok=l=>(reg==='Todos'||l[0]=
  $('grid').innerHTML=L.map((l,i)=>!ok(l)?'':`<article class="p">${foto(i)}<h3>${esc(l[1])}</h3><small>${l[2]}</small><p>${l[3]}${l[4]?`<b class="av">${l[4]}</b>`:''}</p><div>${l[5]?'<span class="off">No disponible</span>':`<label><input type="checkbox" id="l${i}" data-i="${i}" ${sel.has(l[1])?'checked':''}>Quiero ir</label>`}<a target="_blank" rel="noopener" aria-label="Ver ${l[1]} en el mapa" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l[1]+', '+l[2]+', Espírito Santo')}">Ver en el mapa</a></div></article>`).join('');bar()}
 function comer(){$('cg').innerHTML=[...new Set(C.map(c=>c[0]))].map(g=>`<article><h3>${g}</h3>${C.map((c,i)=>c[0]!==g?'':`<article><b>${c[1]}</b><small>${c[2]}</small><p>${c[3]}</p><div><label><input type="checkbox" id="c${i}" data-c="${i}" ${sel.has(c[1])?'checked':''}>Quiero ir</label><a target="_blank" rel="noopener" aria-label="Ver ${c[1]} en el mapa" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c[1]+', '+c[2]+', Espírito Santo')}">Ver en el mapa</a></div></article>`).join('')}</article>`).join('')}
 $('cg').onchange=e=>{const n=C[e.target.dataset.c][1];e.target.checked?sel.add(n):sel.delete(n);bar()};
-$('rg').innerHTML=R.map((r,i)=>`<article><h3>${r[0]}</h3>${r[1]?`<p>${r[1]}</p>`:''}<ol>${r[2].map(x=>`<li><b>${L[x][1]}</b><br>${L[x][2]}</li>`).join('')}${r[3]?`<li class="alm"><b>Almuerzo: ${r[3]}</b><br>${C.find(c=>c[1]===r[3])[2]}</li>`:''}</ol><button class="btn" data-r="${i}">Elegir esta ruta</button></article>`).join('');
+$('rg').innerHTML=R.map((r,i)=>`<article><h3>${r[0]}</h3>${r[1]?`<p>${r[1]}</p>`:''}<ol>${r[2].map(x=>`<li><b>${L[x][1]}</b><br>${L[x][2]}</li>`).join('')}${r[3]?`<li class="alm"><b>${r[4]}: ${r[3]}</b><br>${C.find(c=>c[1]===r[3])[2]}</li>`:''}</ol><button class="btn" data-r="${i}">Elegir esta ruta</button></article>`).join('');
 $('chips').onclick=e=>{const b=e.target.closest('button');if(b){reg=b.textContent;draw();[...$('chips').children].find(c=>c.textContent===reg).focus()}};
 $('grid').onchange=e=>{const n=L[e.target.dataset.i][1];e.target.checked?sel.add(n):sel.delete(n);bar()};
 $('rg').onclick=e=>{const b=e.target.closest('button');if(b){sel=new Set(R[b.dataset.r][2].map(x=>L[x][1]).concat(R[b.dataset.r][3]||[]));reg='Todos';$('busca').value='';draw();comer();b.textContent='Ruta elegida';setTimeout(()=>b.textContent='Elegir esta ruta',2000)}};

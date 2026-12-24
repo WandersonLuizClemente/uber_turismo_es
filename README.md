@@ -1,6 +1,6 @@
 # Roteiro turístico capixaba
 
-Página com 43 lugares do Espírito Santo, busca, filtro por região, 13 indicações de onde comer, dez roteiros de um dia e envio da lista pelo WhatsApp.
+Página com 44 lugares do Espírito Santo, busca, filtro por região, 14 indicações de onde comer, onze roteiros de um dia e envio da lista pelo WhatsApp.
 
 - `index.html`: a página completa, sem etapa de build. Abra no navegador.
 - `fotos/`: fotos dos lugares. Autores e licenças em `CREDITOS.md`; mantenha os créditos ao reutilizar.
