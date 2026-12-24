@@ -1,6 +1,6 @@
 # Roteiro turístico capixaba
 
-Página com 43 lugares do Espírito Santo, busca, filtro por região, oito roteiros de um dia e envio da lista pelo WhatsApp.
+Página com 43 lugares do Espírito Santo, busca, filtro por região, 13 indicações de onde comer, dez roteiros de um dia e envio da lista pelo WhatsApp.
 
 - `index.html`: a página completa, sem etapa de build. Abra no navegador.
 - `fotos/`: fotos dos lugares. Autores e licenças em `CREDITOS.md`; mantenha os créditos ao reutilizar.
@@ -8,7 +8,7 @@ Página com 43 lugares do Espírito Santo, busca, filtro por região, oito rotei
 
 ## Editar
 
-Os lugares ficam na lista `L` e os roteiros na lista `R`, no fim do `index.html`. Os roteiros usam o nome do lugar exatamente como está em `L`. Para reabrir um lugar fechado, como o Morro do Moreno, apague o aviso e o `1` no fim da linha dele. A lista `F` liga cada foto ao lugar pela mesma posição. Para trocar o número, altere `FONE`, os links e textos visíveis e gere um novo QR Code.
+Os lugares ficam na lista `L` e os roteiros na lista `R`, no fim do `index.html`. Os roteiros usam o nome do lugar exatamente como está em `L`. Para reabrir um lugar fechado, como o Morro do Moreno, apague o aviso e o `1` no fim da linha dele. Os restaurantes ficam na lista `C`. A lista `F` liga cada foto ao lugar pela mesma posição. Para trocar o número, altere `FONE`, os links e textos visíveis e gere um novo QR Code.
 
 ## Publicar no GitHub Pages
 
