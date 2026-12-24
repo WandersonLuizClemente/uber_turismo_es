@@ -2,7 +2,7 @@
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Roteiro turístico capixaba</title>
-<meta name="claude:search" content="Guia de pontos turísticos do Espírito Santo, com lugares por região e roteiros de um dia. A pessoa busca, filtra, marca os lugares que quer conhecer e envia a lista pelo WhatsApp ou por QR Code. Página azul e rosa, com foto aérea do Convento da Penha na capa e fotos dos lugares. Site de turismo, guia de viagem, landing page.">
+<meta name="claude:search" content="Guia de pontos turísticos do Espírito Santo, com praias, morros, rampas de voo livre e roteiros de um dia. A pessoa busca, filtra, marca os lugares que quer conhecer e envia a lista pelo WhatsApp ou por QR Code. Página azul e rosa, com foto aérea do Convento da Penha na capa e fotos dos lugares. Site de turismo, guia de viagem, landing page.">
 <meta name="description" content="Pontos turísticos do Espírito Santo por região. Escolha os lugares e envie seu roteiro pelo WhatsApp.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Gabarito:wght@600;700&display=swap">
 <style>
@@ -40,6 +40,7 @@ h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size
 .p figure{margin:0 0 6px}.p img,.p figure svg{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:10px;background:var(--soft)}.p figcaption{font-size:13px;line-height:1.35;margin-top:6px;opacity:.85}.p figcaption a{display:inline;font-size:13px}
 .p:has(:checked) img,.p:has(:checked) figure svg{outline:4px solid var(--pink)}.p{padding:0 0 26px;display:flex;flex-direction:column;gap:6px}.p small{font-size:15px;opacity:.8}.p p{font-size:16px;flex:1}
 .p div{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.p a{color:inherit;min-height:44px;display:flex;align-items:center;font-size:16px}
+.av{display:block;margin-top:8px;font-size:15px;color:light-dark(#a02a42,#ff9fae)}.off{font-weight:600;opacity:.75}
 .p label{display:flex;gap:9px;align-items:center;min-height:44px;font-weight:600;cursor:pointer}.p input{width:22px;height:22px;accent-color:#c5405a}
 </style>
 <main>
@@ -47,13 +48,13 @@ h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size
 <div class="chips" id="chips"></div><input type="search" id="busca" aria-label="Buscar lugar ou cidade" placeholder="Buscar lugar ou cidade"><p id="total" aria-live="polite"></p><div class="grid" id="grid"></div></div></section>
 
 <style>
-.rot{background:var(--soft)}.rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:36px;margin-top:28px}
+.rot{background:var(--soft)}.rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:40px 36px;margin-top:28px}
 .rg article{display:flex;flex-direction:column}.rg ol{list-style:none;margin:14px 0 18px;padding:0;flex:1}.rg li{position:relative;padding:0 0 16px 26px}
 .rg li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:50%;background:#c5405a}
 .rg li:not(:last-child)::after{content:"";position:absolute;left:5px;top:19px;bottom:-7px;width:2px;background:#c5405a}
 .rg .btn{background:var(--sea);align-self:start}
 </style>
-<section class="band rot" id="roteiros"><div class="in"><h2>Quatro roteiros de um dia</h2><p style="margin-top:10px">Use um deles como ponto de partida. A ordem pode mudar com o trânsito, o clima e o local de saída.</p><div class="rg" id="rg"></div></div></section>
+<section class="band rot" id="roteiros"><div class="in"><h2>Roteiros de um dia</h2><p style="margin-top:10px">Use um deles como ponto de partida. A ordem pode mudar com o trânsito, o clima e o local de saída.</p><div class="rg" id="rg"></div></div></section>
 
 <style>
 .como .in{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:32px 64px;align-items:center}.como ol{margin:20px 0 0;padding-left:24px;display:grid;gap:14px}.como li::marker{font-weight:600}
@@ -61,7 +62,7 @@ h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size
 @media(max-width:700px){.como .in{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band como" id="como"><div class="in"><div><h2>Como funciona</h2><ol><li><b>Marque os lugares</b> ou comece por um dos roteiros prontos.</li><li><b>Envie a lista.</b> O WhatsApp abre com a mensagem escrita; inclua a data e o número de pessoas.</li><li><b>Acerte os detalhes.</b> Horário, ponto de encontro e valor são combinados na conversa.</li></ol></div><div class="qr"><svg role="img" aria-label="QR Code que abre o WhatsApp do Wanderson" viewBox="0 0 49 49" class="segno"><path fill="#fff" d="M0 0h49v49h-49z"/><path class="qrline" stroke="#0b2233" d="M4 4.5h7m1 0h2m1 0h3m3 0h1m5 0h1m2 0h2m3 0h1m2 0h7m-41 1h1m5 0h1m4 0h1m3 0h1m1 0h1m1 0h1m8 0h5m1 0h1m5 0h1m-41 1h1m1 0h3m1 0h1m3 0h1m1 0h2m2 0h1m4 0h1m2 0h1m4 0h2m3 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m1 0h1m3 0h3m1 0h3m2 0h2m1 0h1m5 0h1m3 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m1 0h1m2 0h3m4 0h1m2 0h4m1 0h2m4 0h1m1 0h1m1 0h3m1 0h1m-41 1h1m5 0h1m1 0h1m2 0h3m1 0h2m1 0h3m7 0h2m1 0h2m1 0h1m5 0h1m-41 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-33 1h2m3 0h3m1 0h1m1 0h3m1 0h2m1 0h5m1 0h1m-33 1h1m3 0h1m1 0h5m1 0h2m1 0h1m1 0h2m2 0h1m4 0h1m2 0h1m3 0h5m2 0h1m-40 1h2m4 0h1m2 0h1m1 0h1m2 0h1m4 0h1m1 0h4m1 0h1m2 0h1m2 0h2m1 0h2m1 0h2m-41 1h4m2 0h4m1 0h2m1 0h2m1 0h2m1 0h1m1 0h3m2 0h1m1 0h2m1 0h5m3 0h1m-41 1h1m3 0h1m2 0h1m1 0h2m1 0h1m4 0h1m3 0h2m1 0h1m1 0h2m1 0h5m1 0h1m1 0h1m1 0h2m-41 1h5m1 0h1m2 0h2m4 0h1m1 0h1m3 0h1m2 0h1m1 0h1m8 0h1m-35 1h1m2 0h2m5 0h2m1 0h1m1 0h1m1 0h5m2 0h3m2 0h1m2 0h4m3 0h1m-41 1h5m1 0h2m1 0h4m1 0h1m5 0h2m4 0h2m1 0h1m2 0h4m1 0h2m1 0h1m-41 1h1m1 0h3m3 0h1m1 0h1m1 0h3m2 0h1m3 0h1m2 0h1m1 0h1m2 0h2m4 0h3m-37 1h2m3 0h3m3 0h1m2 0h1m1 0h8m1 0h2m1 0h1m1 0h1m3 0h1m-36 1h1m1 0h1m1 0h2m1 0h5m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h2m3 0h5m2 0h2m-40 1h2m1 0h4m1 0h1m2 0h4m1 0h1m5 0h2m2 0h2m5 0h2m1 0h4m-41 1h2m3 0h1m2 0h1m3 0h4m1 0h4m1 0h1m5 0h4m1 0h3m1 0h1m1 0h1m-39 1h1m2 0h3m1 0h3m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m2 0h1m1 0h2m2 0h1m1 0h1m-37 1h1m3 0h1m1 0h1m1 0h1m2 0h4m5 0h1m1 0h4m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m-39 1h1m3 0h1m1 0h1m3 0h2m2 0h1m1 0h1m1 0h5m1 0h2m1 0h1m2 0h3m2 0h1m2 0h1m-40 1h3m1 0h1m1 0h4m2 0h1m1 0h4m2 0h1m4 0h2m1 0h4m1 0h1m2 0h1m1 0h1m-34 1h2m3 0h1m1 0h1m3 0h3m1 0h1m4 0h1m2 0h2m1 0h1m2 0h1m1 0h1m1 0h2m-41 1h1m1 0h1m1 0h1m2 0h2m1 0h2m2 0h2m4 0h1m1 0h4m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m-39 1h1m1 0h1m1 0h2m3 0h1m2 0h2m1 0h2m1 0h4m2 0h2m4 0h3m4 0h2m-41 1h1m1 0h1m2 0h1m1 0h5m4 0h3m2 0h2m3 0h2m1 0h6m2 0h1m1 0h1m-39 1h1m1 0h1m1 0h8m1 0h2m1 0h1m2 0h1m1 0h1m3 0h2m1 0h2m1 0h2m1 0h1m-36 1h1m1 0h1m1 0h2m1 0h1m3 0h3m5 0h1m2 0h1m1 0h2m1 0h2m4 0h4m1 0h3m-39 1h3m1 0h3m5 0h1m2 0h3m2 0h4m1 0h1m1 0h2m2 0h1m6 0h1m-38 1h3m1 0h5m1 0h1m1 0h1m1 0h7m3 0h4m2 0h1m3 0h1m1 0h1m-40 1h4m1 0h4m1 0h2m2 0h5m1 0h3m1 0h1m1 0h4m1 0h7m-30 1h1m1 0h5m2 0h1m5 0h1m3 0h2m1 0h1m1 0h1m3 0h1m2 0h2m-41 1h7m1 0h2m1 0h1m2 0h1m3 0h1m1 0h4m1 0h3m1 0h4m1 0h1m1 0h1m1 0h3m-41 1h1m5 0h1m2 0h2m2 0h1m2 0h1m4 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m3 0h1m2 0h1m-40 1h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h1m4 0h1m3 0h2m3 0h1m1 0h7m-38 1h1m1 0h3m1 0h1m3 0h2m2 0h2m1 0h2m2 0h2m2 0h3m1 0h2m1 0h1m2 0h1m3 0h1m-40 1h1m1 0h3m1 0h1m4 0h3m1 0h1m2 0h1m1 0h4m2 0h2m2 0h2m1 0h1m3 0h1m2 0h1m-41 1h1m5 0h1m2 0h3m2 0h2m2 0h4m4 0h1m1 0h2m5 0h1m3 0h2m-41 1h7m1 0h1m1 0h2m1 0h2m1 0h4m1 0h1m4 0h1m2 0h1m2 0h2m1 0h3m1 0h1"/></svg><p>Aponte a câmera do celular para abrir a conversa.</p></div></div></section>
-<section class="band"><div class="in"><h2>Antes de sair</h2><div class="rg"><p><b>Confirme a visitação.</b> Igrejas, museus e parques mudam horários e podem exigir agendamento.</p><p><b>Trilhas pedem preparo.</b> No Mestre Álvaro, na Pedra Azul e no Pico da Bandeira, consulte as regras da unidade e vá com quem conhece o caminho.</p><p><b>Distância conta.</b> Itaúnas, Caparaó e Pancas ficam longe da capital e rendem mais com pernoite.</p></div></div></section>
+<section class="band"><div class="in"><h2>Antes de sair</h2><div class="rg"><p><b>Confirme a visitação.</b> Igrejas, museus e parques mudam horários e podem exigir agendamento.</p><p><b>Trilhas pedem preparo.</b> No Mestre Álvaro, na Pedra Azul e no Pico da Bandeira, consulte as regras da unidade, vá com guia e evite dias de chuva.</p><p><b>Voo só com piloto credenciado.</b> O voo duplo é contratado à parte, direto com o instrutor, e pode ser cancelado por causa do vento ou da chuva.</p><p><b>Distância conta.</b> Itaúnas, Caparaó, Pancas e Baixo Guandu ficam longe da capital e rendem mais com pernoite.</p></div></div></section>
 </main>
 
 <style>
@@ -75,7 +76,7 @@ footer{background:var(--sea);color:#fff}footer .in{display:flex;flex-wrap:wrap;g
 <script>{
 // Para trocar o contato, altere o número aqui (55 + DDD + número) e os textos visíveis no HTML.
 const FONE='5527999990722';
-// [região, lugar, município, descrição]
+// [região, lugar, município, descrição, aviso (opcional), 1 = fechado (opcional)]
 const L=[
 ['Vitória','Catedral Metropolitana','Vitória','Torres e vitrais de inspiração neogótica no Centro Histórico.'],
 ['Vitória','Palácio Anchieta','Vitória','Antigo colégio jesuíta, hoje sede do governo estadual, com espaço para exposições.'],
@@ -85,11 +86,11 @@ const L=[
 ['Vitória','Paneleiras de Goiabeiras','Vitória','Artesãs que fazem à mão a panela de barro da moqueca, um ofício reconhecido pelo Iphan.'],
 ['Vila Velha','Convento da Penha','Vila Velha','Santuário no alto do morro, com vista para a baía, Vitória e a Terceira Ponte.'],
 ['Vila Velha','Prainha','Vila Velha','Núcleo histórico onde começou a colonização, com a Igreja do Rosário.'],
-['Vila Velha','Morro do Moreno','Vila Velha','Subida a pé com vista aberta para o mar e as duas cidades.'],
+['Vila Velha','Morro do Moreno','Vila Velha','Mirante sobre a Terceira Ponte e a Praia da Costa, com rampa de voo livre.','Fechado para obras. Previsão de conclusão: agosto de 2027.',1],
 ['Vila Velha','Farol de Santa Luzia','Vila Velha','Farol do século XIX sobre as pedras da Praia da Costa.'],
 ['Vila Velha','Barra do Jucu','Vila Velha','Vila de pescadores, surfe e congo, a tradição musical capixaba.'],
 ['Serra','Igreja e Residência dos Reis Magos','Serra, Nova Almeida','Conjunto jesuíta do período colonial, em um alto com vista para o mar.'],
-['Serra','Mestre Álvaro','Serra','Maciço de 833 metros coberto de Mata Atlântica, com trilhas.'],
+['Serra','Mestre Álvaro','Serra','Maciço de 833 metros com Mata Atlântica. A subida leva de 3 a 4 horas e exige preparo físico.','Suba só com guia. Reserve o dia inteiro.'],
 ['Serra','Manguinhos','Serra','Balneário com clima de vila, árvores perto da areia e frutos do mar.'],
 ['Serra','Jacaraípe','Serra','Praia de ondas, conhecida pelo surfe, e a Casa de Pedra.'],
 ['Litoral sul','Praia do Morro','Guarapari','A praia urbana mais movimentada da cidade, com orla completa.'],
@@ -112,7 +113,14 @@ const L=[
 ['Norte','Dunas de Itaúnas','Conceição da Barra','Dunas à beira-mar, vila de forró e história de uma vila soterrada.'],
 ['Norte','Regência','Linhares','Foz do Rio Doce, surfe e conservação de tartarugas marinhas.'],
 ['Norte','Lagoa Juparanã','Linhares','Uma das maiores lagoas do país em volume de água doce.'],
-['Norte','Pontões Capixabas','Pancas','Paredões de granito que cercam vales e lavouras.']];
+['Norte','Pontões Capixabas','Pancas','Paredões de granito que cercam vales e lavouras.'],
+['Cariacica','Monte Mochuara (Moxuara)','Cariacica','Pedra de 718 metros, símbolo da cidade. O passeio é pela zona rural, na base do monte.','Subida ao topo só com autorização confirmada na prefeitura.'],
+['Voo livre','Rampa de Cachoeira Alta','Alfredo Chaves','Rampa a 450 metros de altitude e cerca de 86 km de Vitória, com escola e voo duplo de parapente.','Agende o voo com antecedência.'],
+['Voo livre','Rampa do Caravaggio','Santa Teresa','A 11 km do centro, com banheiros, lanchonete e voo duplo. Costuma abrir em fins de semana e feriados.','Confirme horário e entrada.'],
+['Voo livre','Rampa de Ubá','Castelo','A 902 metros de altitude, recebe competições nacionais e mundiais. Melhor época: março a setembro.'],
+['Voo livre','Rampa do Monjolo','Baixo Guandu','Referência internacional de voo, a cerca de 20 km da sede. O trecho final é de terra.','Fica longe da capital: melhor com pernoite.'],
+['Voo livre','Rampa Pedra do Urubu','Viana','A opção mais perto de Vitória, com acesso pela BR-262.','Confirme o funcionamento.'],
+['Voo livre','Rampa do Mirante','Vargem Alta','Na rodovia entre Cachoeiro e Vargem Alta, com acesso por asfalto, bar e restaurante.','Confirme o funcionamento.']];
 // posição em L: [foto, arquivo no Wikimedia Commons, autor, licença]
 const F={"0": ["catedral", "Catedral Metropolitana de Vitória Espírito Santo 2019-2908.jpg", "Paul R. Burley", "CC BY-SA 4.0"],
 "1": ["palacio-anchieta", "Palácio Anchieta Vitória Espírito Santo 2019-4649.jpg", "Paul R. Burley", "CC BY-SA 4.0"],
@@ -148,14 +156,23 @@ const F={"0": ["catedral", "Catedral Metropolitana de Vitória Espírito Santo 2
 "32": ["itaunas", "Dunas de Itaúnas ES.jpg", "Lemoris", "CC BY-SA 4.0"],
 "33": ["regencia", "Regência - Linhares - panoramio.jpg", "Rafael Vianna Croffi", "CC BY-SA 3.0"],
 "34": ["juparana", "Lagoa Juparanã - Linhares-ES - panoramio.jpg", "Vilamir Azevedo", "CC BY-SA 3.0"],
-"35": ["pontoes", "Monumento Natural dos Pontões Capixabas - vista.JPG", "Misstetei", "CC BY-SA 3.0"]};
+"36": ["moxuara", "Vista parcial da sede de Cariacica ES com o Monte Mochuara ao fundo.JPG", "HVL", "CC BY 4.0"], "37": ["rampa-alfredo-chaves", "FernandoMadeira RampadeVooLivre AlfredoChaves ES (40849505412).jpg", "Fernando Madeira/MTur Destinos", "Domínio público"], "35": ["pontoes", "Monumento Natural dos Pontões Capixabas - vista.JPG", "Misstetei", "CC BY-SA 3.0"]};
 const lic=t=>{const m=t.match(/^CC (BY(?:-SA)?) ([\d.]+)$/);return m?`<a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/">${t}</a>`:t};
-const foto=i=>{const f=F[i];return f?`<figure><img src="fotos/${f[0]}.jpg" width="640" height="427" loading="lazy" alt="${esc(L[i][1])}, ${L[i][2]}"><figcaption><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f[1])}">Foto: ${f[2]}</a> · ${lic(f[3])}</figcaption></figure>`:'<figure><svg viewBox="0 0 640 427" aria-hidden="true"><path fill="#f5b7b8" d="M0 0h640v427H0z"/><path fill="#6f86ab" d="M0 300q150-190 300-40t340-60v227H0z"/><path fill="#2f6b57" d="M0 360q200-110 360-20t280-30v117H0z"/></svg></figure>'};
-const R=[['Fé e história',[6,7,1,0]],['Serra litorânea',[11,14,13]],['Sol em Guarapari',[19,16,17]],['Friozinho da montanha',[24,23,25]]];
+const foto=i=>{const f=F[i];if(!f&&L[i][0]==='Voo livre')return `<figure><svg viewBox="0 0 640 427" aria-hidden="true"><path fill="#8cc3dc" d="M0 0h640v427H0z"/><path fill="#6f86ab" d="M0 330q160-120 320-40t320-60v197H0z"/><path fill="#2f6b57" d="M0 270q150 10 260 90t380 40v27H0z"/><path fill="none" stroke="#0d2b40" stroke-width="2" d="M292 118l74 118M350 88l16 148M418 86l-50 150M476 112L368 236"/><path fill="#c5405a" d="M282 122q96-92 204-6-14-4-24 6-80-54-158 4-10-10-22-4z"/><circle cx="367" cy="232" r="7" fill="#0d2b40"/><path stroke="#0d2b40" stroke-width="10" stroke-linecap="round" d="M367 246v16l20 8" fill="none"/></svg></figure>`;return f?`<figure><img src="fotos/${f[0]}.jpg" width="640" height="427" loading="lazy" alt="${esc(L[i][1])}, ${L[i][2]}"><figcaption><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f[1])}">Foto: ${f[2]}</a> · ${lic(f[3])}</figcaption></figure>`:'<figure><svg viewBox="0 0 640 427" aria-hidden="true"><path fill="#f5b7b8" d="M0 0h640v427H0z"/><path fill="#6f86ab" d="M0 300q150-190 300-40t340-60v227H0z"/><path fill="#2f6b57" d="M0 360q200-110 360-20t280-30v117H0z"/></svg></figure>'};
+// [título, observação, lugares pelo nome]
+const R=[
+['Fé e história','',['Convento da Penha','Prainha','Palácio Anchieta','Catedral Metropolitana']],
+['Serra litorânea','',['Igreja e Residência dos Reis Magos','Jacaraípe','Manguinhos']],
+['Sol em Guarapari','',['Parque Paulo César Vinha','Praia da Areia Preta','Meaípe']],
+['Friozinho da montanha','',['Centro de Domingos Martins','Pedra Azul','Venda Nova do Imigrante']],
+['Subida ao Mestre Álvaro','Dia inteiro de trilha, com guia e saída cedo.',['Mestre Álvaro']],
+['Moxuara e Viana','Paisagem da zona rural e rampa perto da capital.',['Monte Mochuara (Moxuara)','Rampa Pedra do Urubu']],
+['Voo em Alfredo Chaves','Voo de manhã e litoral à tarde, se o tempo ajudar.',['Rampa de Cachoeira Alta','Santuário de São José de Anchieta','Iriri']],
+['Voo em Santa Teresa','Melhor aos sábados, domingos e feriados.',['Rampa do Caravaggio','Santa Teresa']]].map(r=>[r[0],r[1],r[2].map(n=>L.findIndex(l=>l[1]===n))]);
 const $=i=>document.getElementById(i),esc=s=>s.replace(/&/g,'&amp;');
 const lim=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const K='roteiro-es';let sel=new Set(),reg='Todos';
-try{sel=new Set(JSON.parse(localStorage.getItem(K)||'[]').filter(n=>L.some(l=>l[1]===n)))}catch(e){}
+try{sel=new Set(JSON.parse(localStorage.getItem(K)||'[]').filter(n=>L.some(l=>l[1]===n&&!l[5])))}catch(e){}
 const zap=t=>'https://wa.me/'+FONE+'?text='+encodeURIComponent(t);
 const oi='Olá, Wanderson! Vi a página de roteiros do Espírito Santo e quero combinar um passeio.';
 $('zap0').href=$('zap1').href=zap(oi);
@@ -165,10 +182,10 @@ function bar(){const n=sel.size;$('n').textContent=n?n+(n>1?' marcados':' marcad
 function draw(){const q=lim($('busca').value.trim()),ok=l=>(reg==='Todos'||l[0]===reg)&&lim(l.join(' ')).includes(q),t=L.filter(ok).length;
  $('total').textContent=t?t+(t>1?' lugares':' lugar'):'Nenhum lugar encontrado. Tente outro nome ou outra região.';
  $('chips').innerHTML=['Todos',...new Set(L.map(l=>l[0]))].map(r=>`<button aria-pressed="${r===reg}">${r}</button>`).join('');
- $('grid').innerHTML=L.map((l,i)=>!ok(l)?'':`<article class="p">${foto(i)}<h3>${esc(l[1])}</h3><small>${l[2]}</small><p>${l[3]}</p><div><label><input type="checkbox" id="l${i}" data-i="${i}" ${sel.has(l[1])?'checked':''}>Quero ir</label><a target="_blank" rel="noopener" aria-label="Ver ${l[1]} no mapa" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l[1]+', '+l[2]+', Espírito Santo')}">Ver no mapa</a></div></article>`).join('');bar()}
-$('rg').innerHTML=R.map((r,i)=>`<article><h3>${r[0]}</h3><ol>${r[1].map(x=>`<li><b>${L[x][1]}</b><br>${L[x][2]}</li>`).join('')}</ol><button class="btn" data-r="${i}">Marcar este roteiro</button></article>`).join('');
+ $('grid').innerHTML=L.map((l,i)=>!ok(l)?'':`<article class="p">${foto(i)}<h3>${esc(l[1])}</h3><small>${l[2]}</small><p>${l[3]}${l[4]?`<b class="av">${l[4]}</b>`:''}</p><div>${l[5]?'<span class="off">Indisponível</span>':`<label><input type="checkbox" id="l${i}" data-i="${i}" ${sel.has(l[1])?'checked':''}>Quero ir</label>`}<a target="_blank" rel="noopener" aria-label="Ver ${l[1]} no mapa" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l[1]+', '+l[2]+', Espírito Santo')}">Ver no mapa</a></div></article>`).join('');bar()}
+$('rg').innerHTML=R.map((r,i)=>`<article><h3>${r[0]}</h3>${r[1]?`<p>${r[1]}</p>`:''}<ol>${r[2].map(x=>`<li><b>${L[x][1]}</b><br>${L[x][2]}</li>`).join('')}</ol><button class="btn" data-r="${i}">Marcar este roteiro</button></article>`).join('');
 $('chips').onclick=e=>{const b=e.target.closest('button');if(b){reg=b.textContent;draw();[...$('chips').children].find(c=>c.textContent===reg).focus()}};
 $('grid').onchange=e=>{const n=L[e.target.dataset.i][1];e.target.checked?sel.add(n):sel.delete(n);bar()};
-$('rg').onclick=e=>{const b=e.target.closest('button');if(b){sel=new Set(R[b.dataset.r][1].map(x=>L[x][1]));reg='Todos';$('busca').value='';draw();b.textContent='Roteiro marcado';setTimeout(()=>b.textContent='Marcar este roteiro',2000)}};
+$('rg').onclick=e=>{const b=e.target.closest('button');if(b){sel=new Set(R[b.dataset.r][2].map(x=>L[x][1]));reg='Todos';$('busca').value='';draw();b.textContent='Roteiro marcado';setTimeout(()=>b.textContent='Marcar este roteiro',2000)}};
 $('busca').oninput=draw;$('limpar').onclick=()=>{sel.clear();draw()};draw();
 }</script></body></html>
