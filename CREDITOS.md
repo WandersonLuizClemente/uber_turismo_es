@@ -42,3 +42,5 @@ Fotos do Wikimedia Commons, recortadas e reduzidas. As versões recortadas de fo
 | `pontoes.jpg` | [Monumento Natural dos Pontões Capixabas - vista.JPG](https://commons.wikimedia.org/wiki/File:Monumento%20Natural%20dos%20Pont%C3%B5es%20Capixabas%20-%20vista.JPG) | Misstetei | CC BY-SA 3.0 |
 | `moxuara.jpg` | [Vista parcial da sede de Cariacica ES com o Monte Mochuara ao fundo.JPG](https://commons.wikimedia.org/wiki/File:Vista_parcial_da_sede_de_Cariacica_ES_com_o_Monte_Mochuara_ao_fundo.JPG) | HVL | CC BY 4.0 |
 | `rampa-alfredo-chaves.jpg` | [FernandoMadeira RampadeVooLivre AlfredoChaves ES (40849505412).jpg](https://commons.wikimedia.org/wiki/File:FernandoMadeira_RampadeVooLivre_AlfredoChaves_ES_(40849505412).jpg) | Fernando Madeira/MTur Destinos | Domínio público |
+
+As imagens `previa.jpg`, `previa-en.jpg` e `previa-es.jpg` são montagens feitas com `capa.jpg` (Tavelini, CC BY-SA 4.0) e seguem a mesma licença. A foto `carro.webp` é do Wanderson, com placa coberta e fundo removido.
