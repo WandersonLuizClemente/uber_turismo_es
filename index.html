@@ -171,7 +171,7 @@ const C=[
 ['Santa Teresa','Giardino Ristorante','Praça Augusto Ruschi, Santa Teresa','Massas e risotos. Abre de quinta a domingo.'],
 ['Santa Teresa','Café Haus','Centro, Santa Teresa','Pratos italianos e internacionais.']];
 const T=[...L,...C];
-// posição em L: [foto, arquivo no Wikimedia Commons, autor, licença]
+// posição em L: [foto, arquivo no Wikimedia Commons, autor, licença, legenda (opcional)]
 const F={"0": ["catedral", "Catedral Metropolitana de Vitória Espírito Santo 2019-2908.jpg", "Paul R. Burley", "CC BY-SA 4.0"],
 "1": ["palacio-anchieta", "Palácio Anchieta Vitória Espírito Santo 2019-4649.jpg", "Paul R. Burley", "CC BY-SA 4.0"],
 "2": ["camburi", "Praia de Camburi - Vitória-ES - panoramio (105).jpg", "Vilamir Azevedo", "CC BY-SA 3.0"],
@@ -206,9 +206,14 @@ const F={"0": ["catedral", "Catedral Metropolitana de Vitória Espírito Santo 2
 "32": ["itaunas", "Dunas de Itaúnas ES.jpg", "Lemoris", "CC BY-SA 4.0"],
 "33": ["regencia", "Regência - Linhares - panoramio.jpg", "Rafael Vianna Croffi", "CC BY-SA 3.0"],
 "34": ["juparana", "Lagoa Juparanã - Linhares-ES - panoramio.jpg", "Vilamir Azevedo", "CC BY-SA 3.0"],
+"38": ["rampa-caravaggio", "Santa Teresa - Vista do Caravaggio.jpg", "Pivotante", "CC BY-SA 4.0", "Vista da rampa"],
+"39": ["rampa-uba", "Seguindo a trilha para o topo do pico do Parque do Forno Grande.jpg", "Evandro Atila Barbosa", "CC BY-SA 4.0", "Serra em Castelo"],
+"40": ["rampa-monjolo", "Baixo guandu. (6963015789).jpg", "Vinicius", "CC BY-SA 2.0", "Paisagem de Baixo Guandu"],
+"41": ["rampa-viana", "Viana - ES (50959075417).jpg", "Rômulo Gama Ferreira", "CC BY 2.0", "Parapente sobre Viana"],
+"42": ["rampa-vargem-alta", "Horizonte de Vargem Alta ES.jpg", "Marina Aguiar", "CC BY 2.0", "Paisagem de Vargem Alta"],
 "43": ["portal-mosteiro", "Portal do mosteiro de Ibiraçu.jpg", "Denis Rizzoli", "CC BY-SA 3.0"], "36": ["moxuara", "Vista parcial da sede de Cariacica ES com o Monte Mochuara ao fundo.JPG", "HVL", "CC BY 4.0"], "37": ["rampa-alfredo-chaves", "FernandoMadeira RampadeVooLivre AlfredoChaves ES (40849505412).jpg", "Fernando Madeira/MTur Destinos", "Domínio público"], "35": ["pontoes", "Monumento Natural dos Pontões Capixabas - vista.JPG", "Misstetei", "CC BY-SA 3.0"]};
 const lic=t=>{const m=t.match(/^CC (BY(?:-SA)?) ([\d.]+)$/);return m?`<a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/">${t}</a>`:t};
-const foto=i=>{const f=F[i];if(!f&&L[i][0]==='Voo livre')return `<figure><svg viewBox="0 0 640 427" aria-hidden="true"><path fill="#8cc3dc" d="M0 0h640v427H0z"/><path fill="#6f86ab" d="M0 330q160-120 320-40t320-60v197H0z"/><path fill="#2f6b57" d="M0 270q150 10 260 90t380 40v27H0z"/><path fill="none" stroke="#0d2b40" stroke-width="2" d="M292 118l74 118M350 88l16 148M418 86l-50 150M476 112L368 236"/><path fill="#c5405a" d="M282 122q96-92 204-6-14-4-24 6-80-54-158 4-10-10-22-4z"/><circle cx="367" cy="232" r="7" fill="#0d2b40"/><path stroke="#0d2b40" stroke-width="10" stroke-linecap="round" d="M367 246v16l20 8" fill="none"/></svg></figure>`;return f?`<figure><img src="fotos/${f[0]}.jpg" width="640" height="427" loading="lazy" alt="${esc(L[i][1])}, ${L[i][2]}"><figcaption><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f[1])}">Foto: ${f[2]}</a> · ${lic(f[3])}</figcaption></figure>`:'<figure><svg viewBox="0 0 640 427" aria-hidden="true"><path fill="#f5b7b8" d="M0 0h640v427H0z"/><path fill="#6f86ab" d="M0 300q150-190 300-40t340-60v227H0z"/><path fill="#2f6b57" d="M0 360q200-110 360-20t280-30v117H0z"/></svg></figure>'};
+const foto=i=>{const f=F[i];return f?`<figure><img src="fotos/${f[0]}.jpg" width="640" height="427" loading="lazy" alt="${f[4]||esc(L[i][1])+', '+L[i][2]}"><figcaption>${f[4]?f[4]+'. ':''}<a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f[1])}">Foto: ${f[2]}</a> · ${lic(f[3])}</figcaption></figure>`:'<figure><svg viewBox="0 0 640 427" aria-hidden="true"><path fill="#f5b7b8" d="M0 0h640v427H0z"/><path fill="#6f86ab" d="M0 300q150-190 300-40t340-60v227H0z"/><path fill="#2f6b57" d="M0 360q200-110 360-20t280-30v117H0z"/></svg></figure>'};
 // [título, observação, lugares pelo nome, refeição pelo nome (opcional), rótulo no lugar de Almoço (opcional)]
 const R=[
 ['Fé e história','',['Convento da Penha','Prainha','Palácio Anchieta','Catedral Metropolitana'],'Restaurante Atlântica'],

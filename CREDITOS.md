@@ -41,6 +41,11 @@ Fotos do Wikimedia Commons, recortadas e reduzidas. As versões recortadas de fo
 | `juparana.jpg` | [Lagoa Juparanã - Linhares-ES - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Lagoa%20Juparan%C3%A3%20-%20Linhares-ES%20-%20panoramio.jpg) | Vilamir Azevedo | CC BY-SA 3.0 |
 | `pontoes.jpg` | [Monumento Natural dos Pontões Capixabas - vista.JPG](https://commons.wikimedia.org/wiki/File:Monumento%20Natural%20dos%20Pont%C3%B5es%20Capixabas%20-%20vista.JPG) | Misstetei | CC BY-SA 3.0 |
 | `portal-mosteiro.jpg` | [Portal do mosteiro de Ibiraçu.jpg](https://commons.wikimedia.org/wiki/File:Portal_do_mosteiro_de_Ibira%C3%A7u.jpg) | Denis Rizzoli | CC BY-SA 3.0 |
+| `rampa-caravaggio.jpg` | [Santa Teresa - Vista do Caravaggio.jpg](https://commons.wikimedia.org/wiki/File:Santa%20Teresa%20-%20Vista%20do%20Caravaggio.jpg) | Pivotante | CC BY-SA 4.0 |
+| `rampa-uba.jpg` | [Seguindo a trilha para o topo do pico do Parque do Forno Grande.jpg](https://commons.wikimedia.org/wiki/File:Seguindo%20a%20trilha%20para%20o%20topo%20do%20pico%20do%20Parque%20do%20Forno%20Grande.jpg) | Evandro Atila Barbosa | CC BY-SA 4.0 |
+| `rampa-monjolo.jpg` | [Baixo guandu. (6963015789).jpg](https://commons.wikimedia.org/wiki/File:Baixo%20guandu.%20%286963015789%29.jpg) | Vinicius | CC BY-SA 2.0 |
+| `rampa-viana.jpg` | [Viana - ES (50959075417).jpg](https://commons.wikimedia.org/wiki/File:Viana%20-%20ES%20%2850959075417%29.jpg) | Rômulo Gama Ferreira | CC BY 2.0 |
+| `rampa-vargem-alta.jpg` | [Horizonte de Vargem Alta ES.jpg](https://commons.wikimedia.org/wiki/File:Horizonte%20de%20Vargem%20Alta%20ES.jpg) | Marina Aguiar | CC BY 2.0 |
 | `moxuara.jpg` | [Vista parcial da sede de Cariacica ES com o Monte Mochuara ao fundo.JPG](https://commons.wikimedia.org/wiki/File:Vista_parcial_da_sede_de_Cariacica_ES_com_o_Monte_Mochuara_ao_fundo.JPG) | HVL | CC BY 4.0 |
 | `rampa-alfredo-chaves.jpg` | [FernandoMadeira RampadeVooLivre AlfredoChaves ES (40849505412).jpg](https://commons.wikimedia.org/wiki/File:FernandoMadeira_RampadeVooLivre_AlfredoChaves_ES_(40849505412).jpg) | Fernando Madeira/MTur Destinos | Domínio público |
 
